@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 255 255 255;
+  --fg: 17 24 39;
+}
+.dark {
+  --bg: 17 24 39;
+  --fg: 243 244 246;
+}
+html, body { height: 100%; }
+body {
+  @apply bg-white text-gray-900 dark:bg-gray-900 dark:text-gray-100;
+}
+.container {
+  @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+.btn {
+  @apply inline-flex items-center justify-center rounded-lg border border-transparent px-3 py-2 text-sm font-medium bg-brand text-white hover:bg-brand-700 transition;
+}
+.btn-outline {
+  @apply inline-flex items-center justify-center rounded-lg px-3 py-2 text-sm font-medium border border-gray-300 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-800;
+}
+.badge {
+  @apply px-2 py-0.5 rounded-full text-xs font-medium;
+}
+.table {
+  @apply w-full border-collapse;
+}
+.table th, .table td {
+  @apply border-b border-gray-200 dark:border-gray-800 text-sm text-left p-3 align-middle;
+}
+.table thead th {
+  @apply bg-gray-50 dark:bg-gray-800 font-semibold;
+}
+.skeleton {
+  @apply animate-pulse bg-gray-200 dark:bg-gray-800 rounded;
+}
